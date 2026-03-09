@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hacker Control Panel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--neon:#00ff9c;
+}
+
+body{
+margin:0;
+font-family:'Share Tech Mono', monospace;
+color:var(--neon);
+background:
+linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.9)),
+url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b") center/cover fixed;
+animation:bgmove 10s infinite alternate;
+}
+
+@keyframes bgmove{
+from{filter:brightness(1)}
+to{filter:brightness(1.2)}
+}
+
+.hidden{display:none}
+
+/* LOCK SCREEN */
+
+#lock{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.lock-box{
+background:rgba(0,0,0,.9);
+padding:30px;
+border-radius:15px;
+text-align:center;
+border:1px solid #00ff9c;
+box-shadow:0 0 20px #00ff9c;
+}
+
+.lock-box input{
+width:100%;
+padding:12px;
+margin-top:10px;
+background:black;
+border:1px solid #00ff9c;
+color:#00ff9c;
+}
+
+.lock-box button{
+margin-top:10px;
+padding:12px;
+width:100%;
+background:#00ff9c;
+border:none;
+font-weight:bold;
+cursor:pointer;
+}
+
+.error{
+color:red;
+margin-top:10px;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:20px;
+border-bottom:1px solid #00ff9c;
+}
+
+header h1{
+font-size:34px;
+letter-spacing:4px;
+text-shadow:
+0 0 10px #00ff9c,
+0 0 20px #00ff9c,
+0 0 40px #00ff9c;
+}
+
+/* BUTTON GRID */
+
+.container{
+padding:20px;
+max-width:900px;
+margin:auto;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.btn{
+display:block;
+text-decoration:none;
+text-align:center;
+padding:18px;
+border-radius:14px;
+color:#00ff9c;
+background:rgba(0,0,0,.8);
+border:1px solid #00ff9c;
+font-size:20px;
+
+box-shadow:
+0 0 10px #00ff9c,
+0 0 20px #00ff9c inset;
+
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:
+0 0 20px #00ff9c,
+0 0 40px #00ff9c inset;
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+padding:15px;
+border-top:1px solid #00ff9c;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LOCK SCREEN -->
+
+<section id="lock">
+
+<div class="lock-box">
+
+<h2>SECURE ACCESS</h2>
+
+<input id="pw" type="password" placeholder="ENTER PASSWORD">
+
+<button onclick="unlock()">UNLOCK</button>
+
+<div id="err" class="error hidden">ACCESS DENIED</div>
+
+</div>
+
+</section>
+
+<!-- MAIN PANEL -->
+
+<section id="app" class="hidden">
+
+<header>
+
+<h1>IRFAN ALI</h1>
+
+<p>HACKER CONTROL PANEL</p>
+
+</header>
+
+<div class="container">
+
+<div class="grid">
+
+<a class="btn" href="https://wa.me/923057115314?text=https://wa.me/923340062959?text=*aslam-o-elakum%20irfan%20Bhai*">𝐂𝐨𝐧𝐭𝐚𝐜𝐭 𝐎𝐰𝐧𝐞𝐫</a>
+<a class="btn" href="https://t.me/Marwan_ALhaj">𝐆𝐁 𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩</a>
+<a class="btn" href="https://hacker-king9848.github.io/Whatsapp-unbanned-tool-/">𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩 𝐔𝐧𝐛𝐚𝐧 𝐓𝐨𝐨𝐥</a>
+<a class="btn" href="🏞️🏞️🏞️">💻💻💻</a>
+<a class="btn" href="🏞️🏞️🏞️">💻💻💻</a>
+<a class="btn" href="🏞️🏞️🏞️">💻💻💻</a>
+<a class="btn" href="🏞️🏞️🏞️">💻💻💻</a>
+<a class="btn" href="🏞️🏞️🏞️">💻💻💻</a>
+<a class="btn" href="🏞️🏞️🏞️">💻💻💻</a>
+<a class="btn" href="🏞️🏞️🏞️">💻💻💻</a>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+© 2026 IRFAN ALI
+
+</div>
+
+</section>
+
+<script>
+
+const PASSWORD="IRFAN ALI";
+
+function unlock(){
+
+const v=document.getElementById("pw").value;
+
+if(v===PASSWORD){
+
+document.getElementById("lock").classList.add("hidden");
+
+document.getElementById("app").classList.remove("hidden");
+
+}else{
+
+document.getElementById("err").classList.remove("hidden");
+
+}
+
+}
+
+</script>
+
+</body>
+  </html>
